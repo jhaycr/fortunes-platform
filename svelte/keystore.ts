@@ -17,9 +17,9 @@ export const OPENROUTER = 'https://openrouter.ai/api/v1';
  * churn, so a 404 from the provider is reported plainly, not hidden. */
 export const DEFAULT_MODEL = 'google/gemma-4-31b-it:free';
 /** The balanced pick: the model the author's own instance reads with
- * by default. Paid, about a tenth of a cent a reading, so it
+ * by default. Paid, about a third of a cent a reading, so it
  * is offered first but never the default — the default costs nothing. */
-export const RECOMMENDED_MODEL = 'minimax/minimax-01';
+export const RECOMMENDED_MODEL = 'mistralai/mistral-large-2512';
 
 function stores(): Storage[] {
 	const out: Storage[] = [];

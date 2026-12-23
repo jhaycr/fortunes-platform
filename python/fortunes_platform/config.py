@@ -13,7 +13,7 @@ additive.
 
     llm:
       base_url: https://openrouter.ai/api/v1
-      model: minimax/minimax-m2
+      model: mistralai/mistral-large-2512
       api_key: "..."            # or api_key_env: <prefix>LLM_API_KEY
       max_tokens: 900
     limits:                     # per-user daily spend caps; omit/blank = no cap

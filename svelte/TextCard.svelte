@@ -74,7 +74,7 @@
 	{appName} simply doesn't offer them. Everything else still works.
 </p>
 <p class="dim examples">
-	OpenRouter: <code>https://openrouter.ai/api/v1</code> · <code>minimax/minimax-m2</code><br />
+	OpenRouter: <code>https://openrouter.ai/api/v1</code> · <code>mistralai/mistral-large-2512</code><br />
 	Anthropic: <code>https://api.anthropic.com/v1</code> · <code>claude-haiku-4-5</code><br />
 	OpenAI: <code>https://api.openai.com/v1</code> · <code>gpt-4o-mini</code><br />
 	Local Ollama: <code>http://ollama:11434/v1</code> · <code>llama3.1</code>
@@ -96,7 +96,7 @@
 		bind:value={model}
 		oninput={() => (saved = false)}
 		disabled={managed('model')}
-		placeholder="minimax/minimax-m2"
+		placeholder="mistralai/mistral-large-2512"
 	/>
 </label>
 <label class="fld">

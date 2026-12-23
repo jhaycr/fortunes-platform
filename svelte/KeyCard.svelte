@@ -236,7 +236,7 @@
 				<select value={customModel ? '__custom' : prefs.model} onchange={(e) => pickModel(e.currentTarget.value)}>
 					{#each models.filter((m) => m.id === RECOMMENDED_MODEL) as m (m.id)}
 						<optgroup label="Recommended: balanced, what this app's own instance uses">
-							<option value={m.id}>{m.name} · ${m.pricePerM.toFixed(2)}/M · about $0.001 a reading</option>
+							<option value={m.id}>{m.name} · ${m.pricePerM.toFixed(2)}/M · about $0.003 a reading</option>
 						</optgroup>
 					{/each}
 					<optgroup label="Free (shared daily quota)">
